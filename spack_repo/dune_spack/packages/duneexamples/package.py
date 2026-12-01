@@ -13,6 +13,7 @@ class Duneexamples(CMakePackage):
     git = "https://github.com/DUNE/duneexamples"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("10.32.00d01", sha256="6c58679bf27ac80dcc2e070894fac695b7118248202e1c93bdc7f4b21b0c482c")
     version("10.32.00d00", sha256="869a64b12e5569874859658cda91de2065ef27c8d950613f29191e94166767fa")
     version("10.31.00d00", sha256="2f7b51bed4367123a96398e750e6297d79a156395b64d084e5947d6c8d75853e")
     version("10.30.00d00", sha256="b2b34ac8ec7aabf3e05e966909c1729ddc577d88cd4a4450bef4a926e4151af7")
