@@ -13,6 +13,7 @@ class Dunedataprep(CMakePackage):
     git = "https://github.com/DUNE/dunedataprep"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("11.00.00d00", sha256="67e64d82b2a2be731752fccaa0cba963932cd65db1a669da5d5fa6080edd2cc7")
     version("10.32.00d01", sha256="e5891bab8e2dafc67498d869dfabf100a7da2df2eda0857243054fdf7a2598bd")
     version("10.32.00d00", sha256="6d409df5896261273b15de146ddab3bf045ee8dbbf4fd7314c01e83214bba54e")
     version("10.31.00d00", sha256="5e641b2e7353c469aec370900ee66a9f8b337dd6eadc2969b64caf6ce8626091")
