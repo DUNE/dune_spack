@@ -16,6 +16,7 @@ class Dunesw(CMakePackage):
     git = "https://github.com/DUNE/dunesw"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("10.32.00d01", sha256="0153d154df122c4f1e6052ca82cba1d0af316987df17ea2bf93c9c4e81ea2d48")
     version("10.32.00d00", sha256="f0bf084610d7d19a49e7ea2790b816af55cfa7f66e101f70748f259bd1fabaa0")
     version("10.31.00d00", sha256="d532a44921a0806bc1a1f363afcd57b529fb60d1959cf74ae561b027c10163bf")
     version("10.30.00d00", sha256="592d049f2418db5fef74a8f92aee2702c3643e76bf344d0bbf1d023d9a61e2e4")
