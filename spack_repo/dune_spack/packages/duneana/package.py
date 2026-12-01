@@ -13,6 +13,7 @@ class Duneana(CMakePackage):
     git = "https://github.com/DUNE/duneana"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("10.32.00d00", sha256="05e1a9ceecde561298a1b9d3e6cc7cc84fb2abe324a8084f0f8e593f46294275")
     version("10.31.00d00", sha256="883c53521c9a795b500fe82f6220d6c4a69d504d626b703e0a0ad392396a98b9")
     version("10.30.00d00", sha256="f30c4dfab931d783cd9868c829e71225e7b12ec6e9f5df89d199ee9ad65681f4")
     version("10.26.00d05", sha256="9ecb7abf3d2dba28045bb008304cab8deab881da9709c7f295590f1e9e846354")
