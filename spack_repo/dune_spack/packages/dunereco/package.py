@@ -76,6 +76,7 @@ class Dunereco(CMakePackage):
     depends_on("hep-hpc")
     #depends_on("python")
     depends_on("py-tensorflow", when="+tensorflow")
+    depends_on("grpc", when="+tensorflow")
     depends_on("py-torch")
     depends_on("triton")
     depends_on("protobuf")
