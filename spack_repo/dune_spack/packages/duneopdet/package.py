@@ -91,6 +91,7 @@ class Duneopdet(CMakePackage):
     depends_on("py-tensorflow", when="+tensorflow")
     depends_on("protobuf")
     depends_on("grpc")
+    depends_on("larsimdnn")
     depends_on("larsimdnn+tensorflow", when="+tensorflow")
     depends_on("larsimdnn~tensorflow", when="~tensorflow")
     depends_on("cetmodules@3", type="build")

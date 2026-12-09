@@ -79,6 +79,7 @@ class Dunereco(CMakePackage):
     depends_on("py-torch")
     depends_on("triton")
     depends_on("protobuf")
+    depends_on("larrecodnn")
     depends_on("larrecodnn+tensorflow", when="+tensorflow")
     depends_on("larrecodnn~tensorflow", when="~tensorflow")
     depends_on("larcv2")
