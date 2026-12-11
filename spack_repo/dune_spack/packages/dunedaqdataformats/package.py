@@ -14,6 +14,7 @@ class Dunedaqdataformats(Package):
     git = "https://github.com/DUNE/dunedaqdataformats"
     url = f"{git}/archive/v4_4_5.tar.gz"
 
+    version("4.4.6", sha256="980e34c66e26f8b4c2f4e1d76fc9bdae0a3ed1470c7ca0c3469372667fb81d7f")
     version("4.4.5", url = "https://github.com/DUNE/dunedaqdataformats/archive/refs/tags/v4_4_5.tar.gz", sha256="fee62823c3a829331f417fc25b59f5203bb0ce4cf7e95d2ea3dbcd11ceb0b10c")
     version("4.4.4", url = "https://github.com/DUNE/dunedaqdataformats/archive/refs/tags/v4_4_4.tar.gz", sha256="4806af70ae20295547fccefb70c93785a14e6b7a0ea1d3a2b7e94e3a47044988")
     version("4.4.0", url = "https://github.com/DUNE/dunedaqdataformats/archive/refs/tags/v4_4_0.tar.gz", sha256="fee0e31693c9fb6747cc252592f6442303c873d4d68ffb43c94a6ca049c97a9e")
