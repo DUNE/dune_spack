@@ -65,6 +65,8 @@ class Dunecore(CMakePackage):
     patch('v09_81_00d00.patch', when='@09.81.00d00')
     patch('v09_92_00d00.patch', when='@09.92.00d00')
     patch('artdaq-core-4.0.patch', when='^artdaq-core@v4:')
+    patch("https://github.com/DUNE/dunecore/commit/44c35fc55fd748c0000b702be6497b9cd143b5df.patch",
+          sha256="80f0907c2fa8c66c62648b585b3e68ded57f9dc4f5fc7d3d3b5dfc9da01427f6", when="@11:11.01")
     def patch(self):
         filter_file('LANGUAGES CXX', 'LANGUAGES CXX C', 'CMakeLists.txt')
         filter_file(r'find_package\( nusimdata REQUIRED EXPORT \)$',
