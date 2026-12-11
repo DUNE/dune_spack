@@ -14,6 +14,7 @@ class Duneopdet(CMakePackage):
     git = "https://github.com/DUNE/duneopdet"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("11.01.00d00", sha256="47c617a19146ea0c211bbbde9d374107f42e9cb8309952b8084624a9a05258d4")
     version("11.00.00d00", sha256="b980c77aa331ff29b635bdd5846705ee2f9c9bce8f22ed5e9e0593645dcc2074")
     version("10.32.00d01", sha256="d006f2839b74e08dc7b0a791b2255df3dd5e7098b7d6c8d7c21ee04ef9f090c3")
     version("10.32.00d00", sha256="4f7e434ff1b1ef4627ce5c1623291a61799cc3eea625e5902ac0825970b1bb96")

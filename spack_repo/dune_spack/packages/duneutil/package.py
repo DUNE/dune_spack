@@ -13,6 +13,7 @@ class Duneutil(CMakePackage):
     git = "https://github.com/DUNE/duneutil"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("11.01.00d00", sha256="8a7ef2b1c012bf40fa878a5818c091104171140b77d929a7e94cb56ddd412d5d")
     version("11.00.00d00", sha256="76ed079c45a5cfce4a613694f8ca233d8c34bb071c5837598264bef243b76229")
     version("10.32.00d01", sha256="c2a0f54d18d06fe5ba8b56079ca474823298286b2354f2f933a8b6892bd17c2d")
     version("10.32.00d00", sha256="27de7e1d45145ae7b5bd0bc004d8dd15d6147eea6e4b7973bb7ee75d3164d688")

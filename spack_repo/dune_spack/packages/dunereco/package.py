@@ -13,6 +13,7 @@ class Dunereco(CMakePackage):
     git = "https://github.com/DUNE/dunereco"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("11.01.00d00", sha256="b879a38e5277eec653d3f01ab2c8d82e264442d40b99d0a358e8726f90d03bcf")
     version("11.00.00d00", sha256="71fea296c93709ad3351b3be25a2604753609382a9d9e0aa3a74e2ce13e2236a")
     version("10.32.00d01", sha256="d4e9ad4b2da727154cd297ddec550c4502ffac7327d2e0c5343e2914a0317d47")
     version("10.32.00d00", sha256="745e88599432070d59f9132854559f1ae53b7331c7644ce5db2adb6d99602610")

@@ -13,6 +13,7 @@ class Dunesim(CMakePackage):
     git = "https://github.com/DUNE/dunesim"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("11.01.00d00", sha256="6db63b699f13ba227195ad1d334fb0c17c70214d0f4e96fad5c226e6192e6ec0")
     version("11.00.00d00", sha256="7678b9c1b0852c92d6a837ba4931b57b8a4c0c40a0e67e7ea19b242e22dbeb09")
     version("10.32.00d01", sha256="39cb18eabba1507e7d26d3113fea6692681280759f0013b61ddb21a931e2543e")
     version("10.32.00d00", sha256="81aa09b5509ef95d8c1f92ec00ea605c260f8eb39c1ae3176a7ccd556e452f2f")
