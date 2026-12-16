@@ -13,6 +13,7 @@ class Protoduneana(CMakePackage):
     git = "https://github.com/DUNE/protoduneana"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("11.01.00d00", sha256="91ed3820e3e69a34a8ea525d964a61218bdc600b85275bbc1da0190049ea977a")
     version("11.00.00d00", sha256="91356ab0ae4860120a806cedd514a174c500908045a97eb63554e9ad121154bc")
     version("10.32.00d01", sha256="2f03e26705a7e21e22aa17921e75daead555ab2b26fa1ae86f6dc1dda7a6ef1d")
     version("10.32.00d00", sha256="c0661746a4d7dde68564b6ee8cedfe2d12f9cb58a60de1bf693ea9c2f7c9b781")
