@@ -13,6 +13,7 @@ class Dunecore(CMakePackage):
     git = "https://github.com/DUNE/dunecore"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("11.02.01d00", sha256="6e4397a24af1aaa56fc833ebd04306c1e458be94d3d930d6302bbc838c1477fd")
     version("11.01.00d00", sha256="01b432deaaf8a1a05635bf485fb4098874e6174c649414cb1709a602e0c13db8")
     version("11.00.00d00", sha256="56f1a56a5ac3c3274a61faddcd243a037012bdbf808da9b7485f4887d66bb05a")
     version("10.32.00d01", sha256="27fe19e81a28716a3ec29effe876754b78aaf0c6ec0b984ff9ddddce9703b247")
