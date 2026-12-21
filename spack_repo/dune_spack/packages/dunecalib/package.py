@@ -13,6 +13,7 @@ class Dunecalib(CMakePackage):
     git = "https://github.com/DUNE/dunecalib"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("11.02.01d00", sha256="9ac06106862f34de80441cb291192615acd6f3acd10b624123d086d0dd2320db")
     version("11.01.00d00", sha256="51773e930df78f72bfcd892cc8b0b365a827ed3d7c927468f5d673feaed2936d")
     version("11.00.00d00", sha256="2a58815a3ef79827ecb7ed5ecde20cb4da7eefce809f7e337d9728894738e8b3")
     version("10.32.00d01", sha256="b05a257c21f72f9370b9bc465ea96e8f2980dbff4200404eab70ece85c7dd9fb")

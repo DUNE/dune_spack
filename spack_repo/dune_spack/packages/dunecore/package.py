@@ -13,6 +13,7 @@ class Dunecore(CMakePackage):
     git = "https://github.com/DUNE/dunecore"
     url = f"{git}/archive/v09_81_00d00.tar.gz"
 
+    version("11.02.01d00", sha256="6e4397a24af1aaa56fc833ebd04306c1e458be94d3d930d6302bbc838c1477fd")
     version("11.01.00d00", sha256="01b432deaaf8a1a05635bf485fb4098874e6174c649414cb1709a602e0c13db8")
     version("11.00.00d00", sha256="56f1a56a5ac3c3274a61faddcd243a037012bdbf808da9b7485f4887d66bb05a")
     version("10.32.00d01", sha256="27fe19e81a28716a3ec29effe876754b78aaf0c6ec0b984ff9ddddce9703b247")
@@ -67,7 +68,7 @@ class Dunecore(CMakePackage):
     patch('v09_92_00d00.patch', when='@09.92.00d00')
     patch('artdaq-core-4.0.patch', when='^artdaq-core@v4:')
     patch("https://github.com/DUNE/dunecore/commit/44c35fc55fd748c0000b702be6497b9cd143b5df.patch",
-          sha256="80f0907c2fa8c66c62648b585b3e68ded57f9dc4f5fc7d3d3b5dfc9da01427f6", when="@11:11.01")
+          sha256="80f0907c2fa8c66c62648b585b3e68ded57f9dc4f5fc7d3d3b5dfc9da01427f6", when="@11:")
     def patch(self):
         filter_file('LANGUAGES CXX', 'LANGUAGES CXX C', 'CMakeLists.txt')
         filter_file(r'find_package\( nusimdata REQUIRED EXPORT \)$',
